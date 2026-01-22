@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Ivyyy! 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="floating-hearts">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <div class="floral-decoration floral-1"></div>
+    <div class="floral-decoration floral-2"></div>
+    <div class="floral-decoration floral-3"></div>
+    <div class="floral-decoration floral-4"></div>
+
+    <div class="spotify-player">
+        <div class="player-info">
+            <div class="player-album-art">
+                <div class="album-art-placeholder">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+                    </svg>
+                </div>
+            </div>
+            <div class="player-details">
+                <div class="player-title">The Only Exception</div>
+                <div class="player-artist">Paramore</div>
+            </div>
+        </div>
+        <div class="player-controls">
+            <button id="audioToggle" class="play-pause-btn" aria-label="Play/Pause">
+                <svg id="playIcon" class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z" />
+                </svg>
+                <svg id="pauseIcon" class="pause-icon hidden" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" />
+                </svg>
+            </button>
+        </div>
+        <div class="player-progress">
+            <div class="progress-bar">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+            <div class="progress-time">
+                <span id="currentTime">0:00</span>
+                <span id="totalTime">0:00</span>
+            </div>
+        </div>
+        <audio id="birthdayAudio" loop>
+            <source src="the-only-exception.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="container">
+        <div id="envelope" class="envelope closed">
+            <div class="envelope-front">
+                <div class="envelope-flap"></div>
+                <div class="envelope-seal">
+                    <div class="seal-heart"></div>
+                </div>
+            </div>
+            <div class="envelope-back"></div>
+            <div class="tap-hint">Tap to open</div>
+        </div>
+
+        <div id="letterContent" class="letter-content hidden">
+            <div class="letter-paper">
+                <div class="letter-header">
+                    <div class="letter-line"></div>
+                </div>
+                <div class="letter-body">
+                    <p class="letter-paragraph">everyone knows you as an independent, tough, reliable, and caring woman.
+                        i genuinely admire you because of that, but i didnt love you solely for those reasons. i didnt
+                        fall in love with you just because of that strong side of u. what made me love you even more is
+                        how genuinely beautiful you are inside and out bebi. it's a privilege to get to know you this
+                        deeply, to be able to love you in the moments when you let your guard down. (and that's honestly
+                        my favorite side of you.)</p>
+                    <p class="letter-paragraph">the moments when you don't have to act like youve got everything figured
+                        out, like you have to handle everything on your own. i know that's what youve gotten used to.
+                        but i'm really grateful that i get to see that soft, vulnerable version of you. there's so much
+                        about you to love and admire, more than you probably give yourself credit for.</p>
+                    <p class="letter-paragraph">i know na birthdays can sometimes bring that quiet pressure, the
+                        overthinking, the feeling that you should be somewhere else by now. but trust me naman na
+                        you are exactly where you're meant to be. everything you've gone through shaped the woman you
+                        are today, strong, kind, thoughtful, and wonderful.</p>
+                    <p class="letter-paragraph">it's okay if things feel confusing or scary sometimes. that doesn't take
+                        away from how capable you are or how far you've come. you handle life with so much grace, even
+                        when it's heavy. andd even on the days when it feels a bit much, i hope you know i'm here,
+                        cheering you on and believing in you.</p>
+                    <p class="letter-paragraph">happy birthday, bebi. i hope today reminds you of how incredible you
+                        really are, how much you've grown through everything, and how much light you bring just by being
+                        you. im sooo proud of you bebi. i hope you celebrate yourself the way you deserve. i love you so
+                        much, ivy. -J</p>
+                </div>
+                <div class="letter-footer">
+                    <div class="letter-line"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
